@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Keycloak Silent Check SSO</title>
+</head>
+<body>
+    <script>
+        function parentOrigin() {
+            try {
+                return window.location.origin;
+            } catch (e) {
+                return null;
+            }
+        }
+
+        function messageParent(message) {
+            var origin = parentOrigin();
+            if (origin) {
+                window.parent.postMessage(message, origin);
+            }
+        }
+
+        messageParent(window.location.search);
+    </script>
+</body>
+</html>
