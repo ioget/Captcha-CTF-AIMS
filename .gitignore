@@ -1,4 +1,4 @@
 jobs-backend/backend/api
 jobs-backend/backend/DASHBOARD_LOGOUT_API.md
 jobs-backend/backend/venv
-job-frontend/node_modules
+job-frontend/node_modulesjobs-backend/backend/instance/*.db
