@@ -49,15 +49,28 @@ cd /home/rosly/Documents/Projet-School/jobs-frontend
 
 2. Install dependencies:
 ```bash
-bun install
+npm install
 ```
 
 3. Start the development server:
 ```bash
-bun dev
+npm run dev
 ```
 
-The frontend server will typically start on: `http://localhost:5173` or `http://localhost:3000`
+The frontend server will start on: `http://localhost:8000`
+
+### Keycloak Configuration
+
+The frontend is configured to use Keycloak for authentication:
+
+- **Keycloak Server**: `http://localhost:8080`
+- **Realm**: `master`
+- **Client ID**: `frontend-app`
+- **Frontend URL**: `http://localhost:8000`
+
+**Note**: Make sure Keycloak is running on localhost:8080 and the client `frontend-app` is configured with:
+- Valid Redirect URIs: `http://localhost:8000/*`
+- Web Origins: `http://localhost:8000`
 
 ## Quick Start Summary
 
@@ -71,13 +84,14 @@ python -m app.main
 ### Frontend
 ```bash
 cd /home/rosly/Documents/Projet-School/jobs-frontend
-bun install
-bun dev
+npm install
+npm run dev
 ```
 
 ## Notes
 - The backend uses Flask with SQLAlchemy for the database
 - The frontend uses React with TypeScript and TailwindCSS
-- CORS is configured to allow requests from `localhost:5173` and `localhost:3000`
+- CORS is configured to allow requests from `localhost:8000`
 - The backend includes rate limiting and JWT authentication
+- Keycloak integration for SSO authentication
 - Database: SQLite (default) - will create `jobfinder.db` file on first run
