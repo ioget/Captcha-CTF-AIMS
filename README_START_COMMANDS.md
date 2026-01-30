@@ -65,12 +65,13 @@ The frontend is configured to use Keycloak for authentication:
 
 - **Keycloak Server**: `http://localhost:8080`
 - **Realm**: `master`
-- **Client ID**: `frontend-app`
+- **Client ID**: `job-finder`
 - **Frontend URL**: `http://localhost:8000`
 
-**Note**: Make sure Keycloak is running on localhost:8080 and the client `frontend-app` is configured with:
+**Note**: Make sure Keycloak is running on localhost:8080 and the client `job-finder` is configured with:
 - Valid Redirect URIs: `http://localhost:8000/*`
 - Web Origins: `http://localhost:8000`
+- Root URL: `http://localhost:8000`
 
 ## Quick Start Summary
 
